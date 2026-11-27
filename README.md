@@ -1,6 +1,6 @@
 # Advertising Sales Prediction
 
-A practice project from my machine learning course. It predicts product
+Practice project built with AI assistance on a public dataset. It predicts product
 sales from TV, radio and newspaper advertising budgets. It has two parts:
 
 - `sales_prediction.py` - trains linear regression and a random forest,
